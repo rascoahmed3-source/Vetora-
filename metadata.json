@@ -1,0 +1,5 @@
+{
+  "name": "Full 360° Multi-Angle Image Generator",
+  "description": "Upload a single image and generate 15 ultra-realistic photos of the same subject from a complete set of different camera angles, maintaining perfect consistency.",
+  "requestFramePermissions": []
+}
